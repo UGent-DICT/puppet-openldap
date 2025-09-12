@@ -158,6 +158,8 @@ class Puppet::Provider::Openldap < Puppet::Provider
       IndexSubstrAnyLen
       IndexSubstrAnyStep
       IndexIntLen
+      LastBind
+      LastBindPrecision
       LastMod
       ListenerThreads
       LocalSSF
@@ -212,6 +214,7 @@ class Puppet::Provider::Openldap < Puppet::Provider
       DbMaxSize
       DbMode
       DbSearchStack
+      PPolicyCheckModule
       PPolicyDefault
       PPolicyHashCleartext
       PPolicyForwardUpdates
